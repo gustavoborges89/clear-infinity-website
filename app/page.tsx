@@ -137,10 +137,9 @@ export default function Home() {
               we deliver professional cleaning solutions you can trust.
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-
+         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-6">
             {/* Upholstery */}
-            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
+            <div className="group col-span-1 overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl lg:col-span-2">
               <div className="h-64 overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900"
