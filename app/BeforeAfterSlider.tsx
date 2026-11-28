@@ -17,16 +17,22 @@ export default function BeforeAfterSlider({
   const [position, setPosition] = useState(50);
 
   return (
-    <div className="w-full min-w-0 overflow-hidden">
-
+    <div
+      className="w-full min-w-0 overflow-hidden"
+      role="group"
+      aria-label={`${alt} before and after cleaning comparison`}
+    >
       {/* IMAGE COMPARISON */}
       <div className="relative aspect-[4/3] w-full overflow-hidden">
 
         {/* AFTER IMAGE */}
         <img
           src={after}
-          alt={`${alt} after cleaning`}
-         className="absolute inset-0 h-full w-full object-contain bg-slate-100"
+          alt={`${alt} after professional cleaning`}
+          loading="lazy"
+          decoding="async"
+          draggable={false}
+          className="absolute inset-0 h-full w-full bg-slate-100 object-contain"
         />
 
         {/* BEFORE IMAGE */}
@@ -38,8 +44,11 @@ export default function BeforeAfterSlider({
         >
           <img
             src={before}
-            alt={`${alt} before cleaning`}
-            className="absolute inset-0 h-full w-full object-contain bg-slate-100"
+            alt={`${alt} before professional cleaning`}
+            loading="lazy"
+            decoding="async"
+            draggable={false}
+            className="absolute inset-0 h-full w-full bg-slate-100 object-contain"
           />
         </div>
 
@@ -69,16 +78,14 @@ export default function BeforeAfterSlider({
           max="100"
           value={position}
           onChange={(e) => setPosition(Number(e.target.value))}
-          aria-label="Slide to compare before and after cleaning"
+          aria-label={`Compare before and after: ${alt}`}
           className="absolute inset-0 z-20 h-full w-full cursor-ew-resize opacity-0"
         />
-
       </div>
 
       <p className="px-3 py-3 text-center text-xs text-slate-500">
         Drag the slider to compare the results
       </p>
-
     </div>
   );
 }

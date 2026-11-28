@@ -54,13 +54,24 @@ export default function Home() {
               PREMIUM CARPET CLEANING SERVICES IN ORLANDO
             </div>
 
+
             <h1 className="text-5xl font-bold leading-tight tracking-tight text-white md:text-7xl">
-              A Cleaner Home.
+              Professional Carpet &
               <br />
               <span className="text-blue-400">
-                A Fresher Life.
+                Upholstery Cleaning
               </span>
+              <br />
+              in Orlando, FL
             </h1>
+
+            <p className="mt-7 max-w-xl text-lg leading-8 text-slate-200">
+              Bring your carpets and upholstered furniture back to life
+              with professional cleaning from Clear Infinity. We serve
+              homes and businesses in Orlando, FL, with services designed
+              to remove dirt, stains and unwanted odors.
+            </p>
+
 
             <p className="mt-7 max-w-xl text-lg leading-8 text-slate-200">
               Experience the difference of professional carpet
@@ -108,8 +119,8 @@ export default function Home() {
 
 
       {/* SERVICES SECTION */}
-      <section id="services" className="bg-slate-50 px-6 py-24">
 
+      <section id="services" className="bg-slate-50 px-6 py-24">
         <div className="mx-auto max-w-7xl">
 
           <div className="mb-16 text-center">
@@ -126,19 +137,25 @@ export default function Home() {
               we deliver professional cleaning solutions you can trust.
             </p>
           </div>
-
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
             {/* Upholstery */}
             <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
-              <div
-                className="h-64 bg-cover bg-center transition duration-500 group-hover:scale-105"
-                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900')" }}
-              />
+              <div className="h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900"
+                  alt="Upholstered sofa in a living room for professional upholstery cleaning"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
               <div className="p-7">
                 <h3 className="text-xl font-bold">Upholstery Cleaning</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-500">
-                  Professional cleaning for sofas, chairs and upholstered furniture.
+                  Professional upholstery cleaning for sofas, couches,
+                  chairs and other upholstered furniture.
                 </p>
                 <a href="#contact" className="mt-5 inline-block font-semibold text-blue-600">
                   Request a Quote →
@@ -148,14 +165,21 @@ export default function Home() {
 
             {/* Carpet */}
             <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
-              <div
-                className="h-64 bg-cover bg-center transition duration-500 group-hover:scale-105"
-                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900')" }}
-              />
+              <div className="h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+                  alt="Residential carpet and living room flooring for professional carpet cleaning"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
               <div className="p-7">
                 <h3 className="text-xl font-bold">Carpet Cleaning</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-500">
-                  Deep carpet cleaning to remove accumulated dirt and refresh your space.
+                  Deep carpet cleaning in Orlando, FL, helping remove dirt,
+                  stains and unwanted odors from residential and commercial carpets.
                 </p>
                 <a href="#contact" className="mt-5 inline-block font-semibold text-blue-600">
                   Request a Quote →
@@ -165,14 +189,47 @@ export default function Home() {
 
             {/* Mattress */}
             <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
-              <div
-                className="h-64 bg-cover bg-center transition duration-500 group-hover:scale-105"
-                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900')" }}
-              />
+              <div className="h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900"
+                  alt="Clean bedroom mattress for professional mattress cleaning"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
               <div className="p-7">
                 <h3 className="text-xl font-bold">Mattress Cleaning</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-500">
-                  Specialized mattress cleaning for a fresher and more comfortable bedroom.
+                  Professional mattress cleaning to help remove stains,
+                  accumulated dirt and unwanted odors for a fresher sleeping environment.
+                </p>
+                <a href="#contact" className="mt-5 inline-block font-semibold text-blue-600">
+                  Request a Quote →
+                </a>
+              </div>
+            </div>
+
+
+            {/* Area Rug */}
+            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
+              <div className="h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1600166898405-da9535204843?w=900"
+                  alt="Decorative area rug in a living room"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div className="p-7">
+                <h3 className="text-xl font-bold">Area Rug Cleaning</h3>
+                <p className="mt-3 text-sm leading-6 text-slate-500">
+                  Professional area rug cleaning to help remove dirt,
+                  stains and unwanted odors while refreshing the look
+                  and feel of your rugs.
                 </p>
                 <a href="#contact" className="mt-5 inline-block font-semibold text-blue-600">
                   Request a Quote →
@@ -183,14 +240,21 @@ export default function Home() {
 
             {/* Commercial */}
             <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
-              <div
-                className="h-64 bg-cover bg-center transition duration-500 group-hover:scale-105"
-                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900')" }}
-              />
+              <div className="h-64 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+                  alt="Modern commercial office interior for professional commercial cleaning"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
               <div className="p-7">
                 <h3 className="text-xl font-bold">Commercial Cleaning</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-500">
-                  Professional cleaning solutions for offices and commercial properties.
+                  Professional commercial carpet and upholstery cleaning
+                  for offices, businesses and commercial properties.
                 </p>
                 <a href="#contact" className="mt-5 inline-block font-semibold text-blue-600">
                   Request a Quote →
@@ -201,6 +265,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
 
 
       {/* WHY CHOOSE US */}
@@ -406,9 +471,9 @@ export default function Home() {
         </div>
       </section>
 
-   {/* CUSTOMER REVIEWS */}
-      
-      
+      {/* CUSTOMER REVIEWS */}
+
+
       {/* CUSTOMER REVIEWS */}
       <section id="reviews" className="bg-slate-50 px-6 py-24">
         <div className="mx-auto max-w-7xl">
@@ -534,7 +599,7 @@ export default function Home() {
               className="h-[480px] w-full rounded-3xl object-cover shadow-xl"
             />
 
-           
+
           </div>
 
           {/* CONTENT */}
@@ -613,8 +678,91 @@ export default function Home() {
       </section>
 
 
-      {/* CONTACT SECTION */}
-     
+
+      {/* SERVICE AREAS SECTION */}
+      <section
+        id="service-areas"
+        className="bg-slate-50 px-6 py-24"
+      >
+        <div className="mx-auto max-w-7xl">
+
+          <div className="mx-auto max-w-3xl text-center">
+
+            <p className="font-semibold tracking-[3px] text-blue-600">
+              PROUDLY SERVING CENTRAL FLORIDA
+            </p>
+
+            <h2 className="mt-4 text-4xl font-bold text-slate-900 md:text-5xl">
+              Professional Cleaning Services in Orlando, FL
+            </h2>
+
+            <p className="mt-6 text-lg leading-8 text-slate-600">
+              Clear Infinity provides professional carpet, upholstery,
+              area rug and mattress cleaning for homes and businesses
+              in Orlando, Winter Garden and surrounding communities.
+            </p>
+
+            <p className="mt-5 leading-8 text-slate-500">
+              We bring professional cleaning services directly to your
+              location, with convenient scheduling and personalized care.
+            </p>
+
+          </div>
+
+          <div className="mt-14 grid gap-6 md:grid-cols-2">
+
+            <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+              <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-3xl">
+                📍
+              </div>
+
+              <h3 className="text-xl font-bold text-slate-900">
+                Orlando, Florida
+              </h3>
+
+              <p className="mt-3 leading-7 text-slate-500">
+                Professional carpet and upholstery cleaning services
+                for residential and commercial properties throughout
+                the Orlando area.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+              <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-3xl">
+                🏡
+              </div>
+
+              <h3 className="text-xl font-bold text-slate-900">
+                Winter Garden, Florida
+              </h3>
+
+              <p className="mt-3 leading-7 text-slate-500">
+                Convenient professional cleaning services delivered
+                directly to homes and businesses in Winter Garden.
+              </p>
+            </div>
+
+          </div>
+
+          <div className="mt-12 text-center">
+
+            <p className="text-sm font-medium text-slate-500">
+              Serving customers within approximately 35 miles of Orlando.
+            </p>
+
+            <a
+              href="#contact"
+              className="mt-7 inline-block rounded-full bg-blue-600 px-9 py-4 font-semibold text-white transition hover:bg-blue-700"
+            >
+              Get Your Free Quote →
+            </a>
+
+          </div>
+
+        </div>
+      </section>
+
+
       {/* SOCIAL MEDIA SECTION */}
       <section className="bg-white px-6 py-20">
         <div className="mx-auto max-w-7xl">

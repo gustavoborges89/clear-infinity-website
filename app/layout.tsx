@@ -17,37 +17,44 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://clearinfinityservice.com"),
 
   title: {
-    default: "Carpet Cleaning Orlando, FL | Clear Infinity",
+    default:
+      "Carpet & Upholstery Cleaning Orlando, FL | Clear Infinity",
     template: "%s | Clear Infinity",
   },
 
   description:
-    "Professional carpet cleaning, upholstery cleaning, mattress cleaning and commercial cleaning in Orlando, FL. Contact Clear Infinity today for a free quote!",
+    "Professional carpet and upholstery cleaning in Orlando, FL. We also clean mattresses and commercial spaces. Contact Clear Infinity for a free quote!",
 
   applicationName: "Clear Infinity",
+
+  alternates: {
+    canonical: "https://clearinfinityservice.com/",
+  },
 
   keywords: [
     "Carpet Cleaning Orlando",
     "Upholstery Cleaning Orlando",
     "Mattress Cleaning Orlando",
     "Commercial Carpet Cleaning Orlando",
-    "Professional Carpet Cleaning",
+    "Couch Cleaning Orlando",
     "Clear Infinity",
   ],
 
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://clearinfinityservice.com",
+    url: "https://clearinfinityservice.com/",
     siteName: "Clear Infinity",
-    title: "Carpet Cleaning Orlando, FL | Clear Infinity",
+    title:
+      "Carpet & Upholstery Cleaning Orlando, FL | Clear Infinity",
     description:
-      "Professional carpet, upholstery, mattress and commercial cleaning services in Orlando, Florida.",
+      "Professional carpet and upholstery cleaning in Orlando, Florida. Request your free quote from Clear Infinity!",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Carpet Cleaning Orlando, FL | Clear Infinity",
+    title:
+      "Carpet & Upholstery Cleaning Orlando, FL | Clear Infinity",
     description:
       "Professional carpet and upholstery cleaning in Orlando, FL. Request your free quote!",
   },
@@ -62,17 +69,16 @@ export const metadata: Metadata = {
   },
 };
 
-
-
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Clear Infinity",
-  url: "https://clearinfinityservice.com",
+  url: "https://clearinfinityservice.com/",
   telephone: "+17747771123",
   image: "https://clearinfinityservice.com/clear-infinity-logo.webp",
   description:
     "Professional carpet cleaning, upholstery cleaning, mattress cleaning and commercial cleaning services in Orlando and Winter Garden, Florida.",
+
   areaServed: {
     "@type": "GeoCircle",
     geoMidpoint: {
@@ -80,11 +86,9 @@ const localBusinessSchema = {
       latitude: 28.5383,
       longitude: -81.3792,
     },
-    geoRadius: {
-      "@type": "Distance",
-      name: "Approximately 35 miles",
-    },
+    geoRadius: 56327,
   },
+
   knowsAbout: [
     "Carpet Cleaning",
     "Upholstery Cleaning",
@@ -94,8 +98,6 @@ const localBusinessSchema = {
     "Pet Odor Removal",
   ],
 };
-
-
 
 export default function RootLayout({
   children,
@@ -107,7 +109,6 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-
       <body className="min-h-full flex flex-col">
         <script
           type="application/ld+json"
@@ -117,7 +118,6 @@ export default function RootLayout({
         />
         {children}
       </body>
-
     </html>
   );
 }
