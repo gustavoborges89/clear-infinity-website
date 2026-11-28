@@ -48,22 +48,24 @@ export default function Home() {
 
         <div className="mx-auto w-full max-w-7xl px-6 pb-12 pt-40">
 
-          <div className="max-w-2xl">
+          <div className="max-w-4xl">
 
             <div className="mb-7 inline-flex rounded-full border border-blue-300/40 bg-blue-400/10 px-5 py-2 text-xs font-semibold tracking-[2px] text-blue-200">
               PREMIUM CARPET CLEANING SERVICES IN ORLANDO
             </div>
 
 
-            <h1 className="text-5xl font-bold leading-tight tracking-tight text-white md:text-7xl">
-              Professional Carpet &
-              <br />
-              <span className="text-blue-400">
+
+            <h1 className="text-5xl font-bold leading-[1.08] tracking-tight text-white md:text-6xl lg:text-7xl">
+              <span className="block">Professional Carpet &</span>
+
+              <span className="block text-blue-400">
                 Upholstery Cleaning
               </span>
-              <br />
-              in Orlando, FL
+
+              <span className="block">in Orlando, FL</span>
             </h1>
+
 
             <p className="mt-7 max-w-xl text-lg leading-8 text-slate-200">
               Bring your carpets and upholstered furniture back to life
@@ -137,7 +139,7 @@ export default function Home() {
               we deliver professional cleaning solutions you can trust.
             </p>
           </div>
-         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-6">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-6">
             {/* Upholstery */}
             <div className="group col-span-1 overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl lg:col-span-2">
               <div className="h-64 overflow-hidden">
