@@ -165,7 +165,7 @@ export default function Home() {
             </div>
 
             {/* Carpet */}
-            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
+            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl lg:col-span-2">
               <div className="h-64 overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
@@ -189,7 +189,7 @@ export default function Home() {
             </div>
 
             {/* Mattress */}
-            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
+            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl lg:col-span-2">
               <div className="h-64 overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900"
@@ -214,7 +214,7 @@ export default function Home() {
 
 
             {/* Area Rug */}
-            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
+            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl lg:col-span-2 lg:col-start-2">
               <div className="h-64 overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1600166898405-da9535204843?w=900"
@@ -240,7 +240,7 @@ export default function Home() {
 
 
             {/* Commercial */}
-            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl">
+            <div className="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-2 hover:shadow-xl lg:col-span-2 lg:col-start-4">
               <div className="h-64 overflow-hidden">
                 <img
                   src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
